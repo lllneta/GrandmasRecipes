@@ -1,0 +1,60 @@
+:root{--cream:#fbf4e6;--card:#fffaf0;--ink:#2e2118;--muted:#6b5a4b;--red:#b8402c;--sage:#587448;--line:#e2d3b8;--gingham:rgba(184,64,44,.16)}
+@media (prefers-color-scheme: dark){
+  :root{--cream:#1d1712;--card:#271f18;--ink:#f6ead6;--muted:#c3b39b;--red:#ee8167;--sage:#9cc084;--line:#44382b;--gingham:rgba(238,129,103,.18)}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.7;font-size:1.05rem}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--red)}
+a:focus-visible{outline:3px solid var(--sage);outline-offset:3px}
+.gingham{height:26px;background-color:var(--cream);
+  background-image:linear-gradient(90deg,var(--gingham) 50%,transparent 50%),linear-gradient(var(--gingham) 50%,transparent 50%);
+  background-size:26px 26px;border-bottom:2px solid var(--red)}
+.wrap{max-width:56rem;margin:0 auto;padding:0 clamp(1rem,4vw,2rem)}
+.script{font-family:"Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-style:italic;font-weight:700;line-height:1.1;margin:0}
+.label{font-family:Arial,Helvetica,sans-serif;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--sage);font-weight:700}
+.hero{padding:clamp(2rem,6vw,4rem) 0 1.5rem;text-align:center}
+.hero h1{font-size:clamp(2.6rem,8vw,4.8rem);color:var(--red)}
+.hero p{max-width:34rem;margin:1rem auto 0;font-size:1.2rem}
+.menu{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;padding:1.5rem 0 3rem}
+.card{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:10px;overflow:hidden}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover;border-bottom:2px solid var(--line)}
+.card .body{padding:1rem 1.1rem 1.3rem}
+.card h2{font-size:1.5rem;margin:.2rem 0 .4rem;color:var(--red)}
+.card p{margin:0;font-size:.98rem}
+.card .go{display:inline-block;margin-top:.7rem;font-family:Arial,Helvetica,sans-serif;font-size:.85rem;font-weight:700;color:var(--red);border-bottom:2px solid var(--red)}
+.card:hover{border-color:var(--red)}
+.card:focus-visible{outline:3px solid var(--sage);outline-offset:3px}
+.note{text-align:center;padding:0 0 3rem;color:var(--muted);font-style:italic}
+/* recipe pages */
+.topnav{display:flex;flex-wrap:wrap;gap:.3rem 1.4rem;padding:.9rem 0;font-family:Arial,Helvetica,sans-serif;font-size:.9rem}
+.topnav a{color:var(--ink);text-decoration:none;border-bottom:2px solid transparent}
+.topnav a:hover,.topnav a[aria-current="page"]{border-bottom-color:var(--red)}
+.topnav .home{margin-right:auto;font-weight:700;color:var(--red)}
+.r-head{padding:1.5rem 0 1rem}
+.r-head h1{font-size:clamp(2.4rem,7vw,4.2rem);color:var(--red)}
+.r-head p{font-size:1.2rem;max-width:38rem;margin:.8rem 0 0}
+.r-art{width:100%;border-radius:10px;border:2px solid var(--line)}
+.meta{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;padding:0;margin:1.2rem 0}
+.meta li{background:var(--card);border:2px solid var(--line);border-radius:999px;padding:.35rem 1rem;font-family:Arial,Helvetica,sans-serif;font-size:.88rem}
+.meta strong{color:var(--sage)}
+.grid{display:grid;grid-template-columns:1fr 1.6fr;gap:2.5rem;padding:1rem 0 2rem}
+.grid h2{font-size:1.6rem;margin:0 0 .6rem;color:var(--red)}
+.grid h3{font-family:Arial,Helvetica,sans-serif;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:var(--sage);margin:1.2rem 0 .3rem}
+.ingredients{background:var(--card);border:2px dashed var(--line);border-radius:10px;padding:1.2rem 1.4rem;align-self:start}
+.ingredients ul{margin:0;padding-left:1.2rem}
+.ingredients li{margin:.25rem 0}
+.steps ol{margin:0;padding-left:1.4rem}
+.steps li{margin:.7rem 0;padding-left:.3rem}
+.tip{background:var(--card);border-left:6px solid var(--sage);padding:1rem 1.3rem;border-radius:0 10px 10px 0;margin:1rem 0 2rem}
+.tip p{margin:.3rem 0 0}
+.pager{display:flex;flex-wrap:wrap;gap:.75rem;padding:0 0 2.5rem}
+.btn{display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:.92rem;text-decoration:none;padding:.75rem 1.2rem;border:2px solid var(--red);color:var(--red);border-radius:6px}
+.btn.primary{background:var(--red);color:#fff}
+.btn:hover{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.btn:focus-visible{outline:3px solid var(--sage);outline-offset:3px}
+footer{border-top:2px solid var(--line);padding:1.3rem 0 2.5rem;font-size:.9rem;color:var(--muted);text-align:center}
+.oops{text-align:center;padding:clamp(3rem,10vw,6rem) 0}
+.oops h1{font-size:clamp(2.6rem,9vw,5rem);color:var(--red)}
+.oops p{max-width:30rem;margin:1rem auto 2rem;font-size:1.2rem}
+@media (max-width:46rem){.menu,.grid{grid-template-columns:1fr}}
